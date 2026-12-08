@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/CW_06/static/css/main.94583003.css",
-    "main.js": "/CW_06/static/js/main.8b3bc64c.js",
-    "static/media/glyphicons-halflings-regular.svg": "/CW_06/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
-    "static/media/glyphicons-halflings-regular.ttf": "/CW_06/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
-    "static/media/glyphicons-halflings-regular.woff": "/CW_06/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
-    "static/media/glyphicons-halflings-regular.eot": "/CW_06/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
-    "static/media/glyphicons-halflings-regular.woff2": "/CW_06/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
-    "index.html": "/CW_06/index.html",
-    "main.94583003.css.map": "/CW_06/static/css/main.94583003.css.map",
-    "main.8b3bc64c.js.map": "/CW_06/static/js/main.8b3bc64c.js.map"
+    "main.css": "/classwork_06/static/css/main.9424114d.css",
+    "main.js": "/classwork_06/static/js/main.8b3bc64c.js",
+    "static/media/glyphicons-halflings-regular.svg": "/classwork_06/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
+    "static/media/glyphicons-halflings-regular.ttf": "/classwork_06/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
+    "static/media/glyphicons-halflings-regular.woff": "/classwork_06/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
+    "static/media/glyphicons-halflings-regular.eot": "/classwork_06/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
+    "static/media/glyphicons-halflings-regular.woff2": "/classwork_06/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
+    "index.html": "/classwork_06/index.html",
+    "main.9424114d.css.map": "/classwork_06/static/css/main.9424114d.css.map",
+    "main.8b3bc64c.js.map": "/classwork_06/static/js/main.8b3bc64c.js.map"
   },
   "entrypoints": [
-    "static/css/main.94583003.css",
+    "static/css/main.9424114d.css",
     "static/js/main.8b3bc64c.js"
   ]
 }
