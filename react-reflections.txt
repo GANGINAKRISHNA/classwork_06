@@ -1,0 +1,62 @@
+REACT REFLECTION RESPONSES
+CW-06 - JavaScript - React
+Date: 12/7/2026
+
+
+1. Component Design & Reusability
+==============================
+
+Breaking the application into smaller components makes the code easier to reuse, understand, and maintain. For example, the List component can display different types of data, such as fruits, vegetables, students, or tasks, by receiving data through props. The Counter component can also be reused in another application without rewriting its functionality. Each component has its own responsibility, which makes debugging easier because problems can be identified and fixed in a specific component instead of searching through the entire application.
+
+
+
+2. State vs Props in UI Management
+===============================
+
+State and props are both used to manage data in React, but they have different purposes. State is used to store data that can change inside a component, while props are used to pass data from a parent component to a child component. In the Counter component, we use setState() to update the count instead of directly changing this.state because React needs to know when the data changes so it can re-render the UI. Directly modifying state does not properly trigger a re-render. Props are read-only, so child components should not modify them directly.
+
+
+
+3. Asset Organization & Scalability
+================================
+
+If my application grew to include 50 components, I would organize related components into separate folders to keep the project clean. For example, I would create folders for common components, lists, and dashboard components. I would use PascalCase for component filenames, such as Counter.jsx and FilteredList.jsx. I would also keep shared utility functions in a separate folder and organize CSS files alongside their components. Images and tests would have their own folders. This structure would make the application easier to navigate, maintain, and expand as more features are added.
+
+
+
+4. DOM vs React's Virtual DOM
+==========================
+
+Direct DOM manipulation means changing webpage elements manually using JavaScript methods like document.getElementById(). React uses a Virtual DOM to keep track of changes and update the necessary parts of the actual DOM. For example, when I click the Counter button, React updates the count and re-renders the component automatically. This makes development easier because I do not have to manually update webpage elements. React's approach also helps avoid unnecessary DOM updates, although it still has rendering and reconciliation costs. I find React easier to work with because I can focus on what the UI should display instead of manually controlling every change.
+
+
+
+5. UI/UX Decisions for Learning & Accessibility
+============================================
+
+To improve the FilteredList component, I would use clear labels for the search bar and dropdown menu so users can easily understand their purpose. I would make sure the controls are keyboard accessible and compatible with screen readers. I would also use sufficient color contrast, readable fonts, and clear visual feedback when a filter is selected. Showing a message when no matching items are found would improve the user experience. For beginners, I would keep the interface simple and provide clear instructions because React concepts like props, state, and the Virtual DOM can initially be difficult to understand.
+
+
+
+6. U1 - Can you distinguish two faulty filters?
+============================================
+
+This requires testing three different filter implementations using six unseen produce records. You need to record the exact ordered output for each implementation. I shouldn't invent test results without the dataset and code.
+
+
+
+7. U2 - What survives a batched update?
+====================================
+
+This requires tracing a specific setState() handler, including the order of queued updates and a newly inserted reset. The exact handler code is needed to calculate the final count.
+
+
+
+8. G1 - Can you defend a performance claim causally?
+=================================================
+
+This requires actual measurements from your running application, including at least 10 trials per variant, median, spread, render counts, and DOM mutations. You must use real results rather than invented measurements.
+
+
+---
+End of Document
